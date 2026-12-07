@@ -38,7 +38,15 @@ const BasicMembershipPage: React.FC = () => {
                     <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                     <div>
                       <h3 className="font-semibold">Chamber Directory Listing</h3>
-                      <p className="text-muted-foreground">Business listed in Chamber directory on Chamber website</p>
+                      <p className="text-muted-foreground">Your business featured in the Chamber's online directory to help customers easily find and connect with you</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
+                    <div>
+                      <h3 className="font-semibold">Sevier County Magazine Ad</h3>
+                      <p className="text-muted-foreground">1/6 Ad in the Sevier County Magazine + discounts to upgrade ad size ($250 value)</p>
                     </div>
                   </div>
                   
@@ -46,7 +54,7 @@ const BasicMembershipPage: React.FC = () => {
                     <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                     <div>
                       <h3 className="font-semibold">Chamber Newsletter</h3>
-                      <p className="text-muted-foreground">Subscription to the Chamber newsletter</p>
+                      <p className="text-muted-foreground">Subscription to the Chamber Newsletter</p>
                     </div>
                   </div>
                   
@@ -54,7 +62,7 @@ const BasicMembershipPage: React.FC = () => {
                     <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                     <div>
                       <h3 className="font-semibold">$30 Fall Festival Booth</h3>
-                      <p className="text-muted-foreground">$30 booth at the Fall Festival (must register by July 1st)</p>
+                      <p className="text-muted-foreground">$30 booth at the Fall Festival (must register by July 1st, $35 savings)</p>
                     </div>
                   </div>
                   
@@ -62,7 +70,7 @@ const BasicMembershipPage: React.FC = () => {
                     <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                     <div>
                       <h3 className="font-semibold">Education Courses</h3>
-                      <p className="text-muted-foreground">Discounted quarterly education courses</p>
+                      <p className="text-muted-foreground">Discounted/Free education courses offered by the Sevier County Entrepreneurship Program</p>
                     </div>
                   </div>
                   
@@ -79,14 +87,6 @@ const BasicMembershipPage: React.FC = () => {
                     <div>
                       <h3 className="font-semibold">Sponsorship Opportunities</h3>
                       <p className="text-muted-foreground">Sponsorship opportunities</p>
-                    </div>
-                  </div>
-                  
-                  <div className="flex items-start gap-3">
-                    <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                    <div>
-                      <h3 className="font-semibold">Chamber Travels</h3>
-                      <p className="text-muted-foreground">Chamber Travels: $100 off Deposit.</p>
                     </div>
                   </div>
                 </div>

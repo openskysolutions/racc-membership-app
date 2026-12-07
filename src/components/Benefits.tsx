@@ -49,11 +49,11 @@ const benefits: Array<{
     checks: { basic: true, enhanced: true, elite: true },
   },
   {
-    label: "$30 booth at the Fall Festival (must register by July lst, $35 savings)",
+    label: "$30 booth at the Fall Festival (must register by July 1st, $35 savings)",
     checks: { basic: true, enhanced: true, elite: true },
   },
   {
-    label: "Discounted/ Free monthly education courses offered by the Sevier County Entrepreneurship Program",
+    label: "Discounted/ Free education courses offered by the Sevier County Entrepreneurship Program",
     checks: { basic: true, enhanced: true, elite: true },
   },
   {
@@ -65,15 +65,11 @@ const benefits: Array<{
     checks: { basic: true, enhanced: true, elite: true },
   },
   {
-    label: "Chamber Travels: $100 Off Deposit",
-    checks: { basic: true, enhanced: true, elite: true },
-  },
-  {
     label: "One free ticket to luncheons every month (excludes Annual Dinner) ($187 value)",
     checks: { basic: false, enhanced: true, elite: true },
   },
   {
-    label: "Receive one professional promotional video for your business (must sign up to redeem, $150 value)",
+    label: "Receive a professional promotional video for your business (must sign up to redeem, $150 value)",
     checks: { basic: false, enhanced: true, elite: true },
   },
   {

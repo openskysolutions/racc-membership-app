@@ -29,13 +29,13 @@ const MembershipLevels: React.FC = () => {
           <CardContent className="text-center flex flex-col flex-grow">
             <div className="text-3xl font-bold mb-4">$300<span className="text-sm font-normal">/year</span></div>
             <ul className="text-left space-y-2 text-sm mb-6 flex-grow">
-              <li>• Business listed in Chamber directory on Chamber website</li>
-              <li>• Subscription to the Chamber newsletter</li>
-              <li>• $30 booth at the Fall Festival (must register by July 1st)</li>
-              <li>• Discounted quarterly education courses</li>
+              <li>• Business featured in the Chamber's online directory</li>
+              <li>• 1/6 Ad in the Sevier County Magazine + discounts to upgrade ad size ($250 value)</li>
+              <li>• Subscription to the Chamber Newsletter</li>
+              <li>• $30 booth at the Fall Festival (must register by July 1st, $35 savings)</li>
+              <li>• Discounted/Free education courses offered by the Sevier County Entrepreneurship Program</li>
               <li>• Networking opportunities at lunches</li>
               <li>• Sponsorship opportunities</li>
-              <li>• Chamber Travels: $100 Off Deposit</li>
             </ul>
             <Button
               size="sm"
@@ -61,9 +61,9 @@ const MembershipLevels: React.FC = () => {
             <div className="text-3xl font-bold mb-4">$550<span className="text-sm font-normal">/year</span></div>
             <ul className="text-left space-y-2 text-sm mb-6 flex-grow">
               <li>• All Basic benefits</li>
-              <li>• One free ticket to luncheons every month (excludes Annual Dinner)</li>
-              <li>• Receive one professional promotional video for your business (must sign up to redeem, $150 value)</li>
-              <li>• Business featured once a year in Richfield Reaper</li>
+              <li>• One free ticket to luncheons every month (excludes Annual Dinner) ($187 value)</li>
+              <li>• Receive a professional promotional video for your business (must sign up to redeem, $150 value)</li>
+              <li>• Business featured once a year in Richfield Reaper (must sign up to redeem, $200 value)</li>
             </ul>
             <Button
               size="sm"
@@ -87,8 +87,8 @@ const MembershipLevels: React.FC = () => {
             <ul className="text-left space-y-2 text-sm mb-6 flex-grow">
               <li>• All Enhanced benefits</li>
               <li>• Business Spotlight once a year on Radio</li>
-              <li>• Free luncheon sponsorship once a year</li>
-              <li>• Ad on placemats for luncheons</li>
+              <li>• Free luncheon sponsorship once a year ($100 value)</li>
+              <li>• Ad on placemats for luncheons ($300 value)</li>
             </ul>
             <Button
               size="sm"

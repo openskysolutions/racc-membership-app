@@ -49,8 +49,8 @@ const EnhancedMembershipPage: React.FC = () => {
                     <div className="flex items-start gap-3">
                       <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                       <div>
-                        <h3 className="font-semibold">Free Monthly Luncheon Ticker</h3>
-                        <p className="text-muted-foreground">One free ticket to luncheons every month (excludes Annual Dinner)</p>
+                        <h3 className="font-semibold">Free Monthly Luncheon Ticket</h3>
+                        <p className="text-muted-foreground">One free ticket to luncheons every month (excludes Annual Dinner) ($187 value)</p>
                       </div>
                     </div>
 
@@ -58,7 +58,7 @@ const EnhancedMembershipPage: React.FC = () => {
                       <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                       <div>
                         <h3 className="font-semibold">Professional Promotional Video</h3>
-                        <p className="text-muted-foreground">Receive one professional promotional video for your business (must sign up to redeem, $150 value)</p>
+                        <p className="text-muted-foreground">Receive a professional promotional video for your business (must sign up to redeem, $150 value)</p>
                       </div>
                     </div>
 
@@ -66,7 +66,7 @@ const EnhancedMembershipPage: React.FC = () => {
                       <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                       <div>
                         <h3 className="font-semibold">Richfield Reaper Feature</h3>
-                        <p className="text-muted-foreground">Business featured once a year in Richfield Reaper</p>
+                        <p className="text-muted-foreground">Business featured once a year in Richfield Reaper (must sign up to redeem, $200 value)</p>
                       </div>
                     </div>
                   </div>

@@ -54,7 +54,7 @@ const EliteMembershipPage: React.FC = () => {
                     <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                     <div>
                       <h3 className="font-semibold">Sponsorship Opportunity</h3>
-                      <p className="text-muted-foreground">Free luncheon sponsorship once a year</p>
+                      <p className="text-muted-foreground">Free luncheon sponsorship once a year ($100 value)</p>
                     </div>
                   </div>
 
@@ -62,7 +62,7 @@ const EliteMembershipPage: React.FC = () => {
                     <Check className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
                     <div>
                       <h3 className="font-semibold">Luncheon Placemat Advertising</h3>
-                      <p className="text-muted-foreground">Advertisement on luncheon placemats throughout the year</p>
+                      <p className="text-muted-foreground">Ad on placemats for luncheons ($300 value)</p>
                     </div>
                   </div>
                 </div>
