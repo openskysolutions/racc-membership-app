@@ -345,10 +345,21 @@ export class NominationsController {
     const currentMonth = now.getMonth(); // 0-11
     const currentYear = now.getFullYear();
     
+    const currentDay = now.getDate();
+
     let startDate: Date;
-    
-    // December (11), January (0), February (1) - special period
-    if (currentMonth === 11 || currentMonth === 0 || currentMonth === 1) {
+
+    // Nov 21 - Dec 20 is the voting cycle that picks the January winners, so every
+    // nomination from July 1st forward is eligible. Monthly voting is closed
+    // Sep 21 - Nov 20, so July-October nominations that never won a monthly award
+    // would otherwise never get a vote.
+    const inJanuaryWinnerCycle =
+      (currentMonth === 10 && currentDay >= 21) || (currentMonth === 11 && currentDay <= 20);
+
+    if (inJanuaryWinnerCycle) {
+      startDate = new Date(currentYear, 6, 1); // July 1st
+    } else if (currentMonth === 11 || currentMonth === 0 || currentMonth === 1) {
+      // December (after the 20th), January, February - special period
       // Start from December 1st of appropriate year
       const decemberYear = currentMonth === 11 ? currentYear : currentYear - 1;
       startDate = new Date(decemberYear, 11, 1); // December 1st
@@ -356,7 +367,7 @@ export class NominationsController {
       // Regular period: 6 months back including current month
       startDate = new Date(currentYear, currentMonth - 5, 1);
     }
-    
+
     // End date is end of current month
     const endDate = new Date(currentYear, currentMonth + 1, 0, 23, 59, 59, 999);
     

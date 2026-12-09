@@ -14,29 +14,30 @@ const BoardMembers: React.FC = () => {
   const BASE_URL = 'https://richfieldareachamber.com';
 
   const executiveBoard: BoardMember[] = [
-    { name: "Katie Lindsay", title: "President", business: "Richfield Monuments", photo: `${BASE_URL}/images/board/KatieLindsay.jpg` },
-    { name: "Jaquel Christensen", title: "President Elect", business: "Home Depot", photo: `${BASE_URL}/images/board/JaquelChristensen.jpg` },
-    { name: "Megan Bird", title: "Vice President", business: "Stonepath Acct", photo: `${BASE_URL}/images/board/MeganBird.jpg` },
-    { name: "Stacey Busk", title: "Past President", business: "First American Title Company", photo: `${BASE_URL}/images/board/Stacey Busk Photo.jpg` },
+    { name: "Megan Bird", title: "President", business: "Stonepath Accounting", photo: `${BASE_URL}/images/board/MeganBird.jpg` },
+    { name: "Heather Madsen", title: "President Elect", business: "Elwood Staffing", photo: `${BASE_URL}/images/board/HeatherMadsen.jpg` },
+    { name: "Nathan Heyborne", title: "Vice President", business: "CTR Eyecare", photo: `${BASE_URL}/images/board/NathanHeyborn.jpg` },
+    { name: "Katie Lindsay", title: "Past President", business: "Richfield Monuments", photo: `${BASE_URL}/images/board/KatieLindsay.jpg` },
   ];
 
   const termBoardMembers: BoardMember[] = [
-    { name: "Ashlin Shaver", title: "Term Board Member", business: "Leona's Bistro" },
-    { name: "Justin Jepson", title: "Term Board Member", business: "All In 1 Print & Sign", photo: `${BASE_URL}/images/board/JustinJepson.jpg` },
     { name: "Devin Johnson", title: "Term Board Member", business: "Black Lotus", photo: `${BASE_URL}/images/board/DevinJohnson.jpg` },
     { name: "Liz Geer", title: "Term Board Member", business: "Trip Taxi", photo: `${BASE_URL}/images/board/LizGeer.jpg` },
-    { name: "Katie Torgerson", title: "Term Board Member", business: "Steve's Steakhouse" },
-    { name: "Heather Madsen", title: "Term Board Member", business: "Elwood Staffing", photo: `${BASE_URL}/images/board/HeatherMadsen.jpg` },
-    { name: "Nathan Heyborn", title: "Term Board Member", business: "CTR Eyecare", photo: `${BASE_URL}/images/board/NathanHeyborn.jpg` },
     { name: "Michael Taylor", title: "Term Board Member", business: "Springer Turner", photo: `${BASE_URL}/images/board/MichaelTaylor.jpg` },
     { name: "Lisa Jensen", title: "Term Board Member", business: "Edward Jones", photo: `${BASE_URL}/images/board/LisaJensen.jpg` },
+    { name: "Lane Tucker", title: "Term Board Member", business: "UIB" },
+    { name: "Christine Meacham", title: "Term Board Member", business: "American Family Insurance" },
+    { name: "Jessamyn Barney", title: "Term Board Member", business: "State Bank of Southern Utah" },
+    { name: "Devin Woolsey", title: "Term Board Member", business: "Monroe Mountain Marketing" },
+    { name: "Devyn Storey", title: "Term Board Member", business: "Thalman Orthodontics" },
+    { name: "Mitch Kunzler", title: "Term Board Member", business: "Intermountain Health" },
   ];
 
   const exOfficioMembers: BoardMember[] = [
     { name: "Kevin Arrington", title: "Ex Officio Board Member", business: "SVC Snow College", photo: `${BASE_URL}/images/board/KevinArrington.jpg` },
     { name: "Michele Jolley", title: "Ex Officio Board Member", business: "Richfield City" },
     { name: "Amy Myers", title: "Ex Officio Board Member", business: "Sevier County Tourism" },
-    { name: "Malcolm Nash", title: "Ex Officio Board Member", business: "Sevier County", photo: `${BASE_URL}/images/board/MalcolmNash.jpg` },
+    { name: "Malcolm Nash", title: "Ex Officio Board Member", business: "Sevier County Economic Development", photo: `${BASE_URL}/images/board/MalcolmNash.jpg` },
     { name: "Cade Douglas", title: "Ex Officio Board Member", business: "Sevier School District", photo: `${BASE_URL}/images/board/CadeDouglas.jpg` },
     { name: "Robert Lovell", title: "Ex Officio Board Member", business: "Mid Utah Radio", photo: `${BASE_URL}/images/board/RobertLovell.jpg` },
   ];
@@ -52,7 +53,7 @@ const BoardMembers: React.FC = () => {
     <section className="container py-8 max-w-6xl mx-auto px-3 md:px-6">
       {/* Hero Section */}
       <div className="text-center mb-8 px-6">
-        <h1 className="text-2xl md:text-4xl font-bold mb-4">2026 Chamber Board of Directors</h1>
+        <h1 className="text-2xl md:text-4xl font-bold mb-4">2027 Chamber Board of Directors</h1>
         <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
           Meet the dedicated leaders guiding the Richfield Area Chamber of Commerce
         </p>

@@ -7,8 +7,8 @@ import { getVotingStatus } from '@/services/nominations';
 import { getYearlyVotingStatus } from '@/services/yearlyVoting';
 import BusinessOfMonthBadge from '@/assets/business-of-month.png';
 import CustomerServiceSuperstarBadge from '@/assets/customer-service-superstar.png';
-import BusinessOfYear2025 from '@/assets/business-of-year-2025.jpg';
-import CustomerServiceSuperstar2025 from '@/assets/customer-service-superstar-2025.jpg';
+import BusinessOfYear2026 from '@/assets/business-of-year-2026.jpg';
+import CustomerServiceSuperstar2026 from '@/assets/customer-service-superstar-2026.jpg';
 import NominationForm from '@/components/nominations/NominationForm';
 import cn from 'classnames'
 
@@ -19,9 +19,11 @@ const NominationsPage: React.FC = () => {
   const { user } = useAuthStore();
   const navigate = useNavigate();
   
-  // Calculate current and last year dynamically
-  const currentYear = new Date().getFullYear();
-  const lastYear = currentYear - 1;
+  // Awards are presented in December, so from December on we celebrate this
+  // year's winners and nominations are for next year's awards.
+  const now = new Date();
+  const awardYear = now.getMonth() === 11 ? now.getFullYear() + 1 : now.getFullYear();
+  const lastYear = awardYear - 1;
 
   // Check if user is board member
   const isBoardMember = user && (user.role === 'admin' || user.role === 'moderator' || user.role === 'board_member');
@@ -51,7 +53,7 @@ const NominationsPage: React.FC = () => {
 
   return (
     <section className="container flex flex-col items-center py-20 pt-0 px-3">
-      {/* Hero Banner - 2024 Winners */}
+      {/* Hero Banner - last year's winners */}
       <div className="w-screen pt-8 mb-8 bg-gradient-to-b from-slate-300 to-slate-200">
 
         <div className={`flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 mb-6 mx-8`}>
@@ -83,11 +85,11 @@ const NominationsPage: React.FC = () => {
           )}
         </div>
         <div className="grid grid-cols-2 gap-3 md:gap-6 px-2 max-w-[1200px] mx-auto">
-          {/* Business of the Year 2024 */}
+          {/* Business of the Year */}
           <div className="bg-white rounded-lg shadow-lg overflow-hidden border-2 border-slate-400">
             <div 
-              className="relative h-64 bg-cover bg-[29%_65%] sm:bg-[29%_45%] md:-[0%_30%] bg-no-repeat filter saturate-150 brightness-110"
-              style={{ backgroundImage: `url(${BusinessOfYear2025})` }}
+              className="relative h-64 bg-cover bg-[50%_30%] sm:bg-[50%_30%] bg-no-repeat filter saturate-150 brightness-110"
+              style={{ backgroundImage: `url(${BusinessOfYear2026})` }}
             >
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
               <div className="absolute bottom-4 left-4 text-white">
@@ -97,11 +99,11 @@ const NominationsPage: React.FC = () => {
             </div>
           </div>
 
-          {/* Customer Service Superstar of the Year 2024 */}
+          {/* Customer Service Superstar of the Year */}
           <div className="bg-white rounded-lg shadow-lg overflow-hidden border-2 border-slate-400">
             <div 
-              className="relative h-64 bg-cover bg-[0%_65%] sm:bg-[0%_42%] bg-no-repeat filter saturate-150 brightness-110"
-              style={{ backgroundImage: `url(${CustomerServiceSuperstar2025})` }}
+              className="relative h-64 bg-cover bg-[50%_28%] sm:bg-[50%_28%] bg-no-repeat filter saturate-150 brightness-110"
+              style={{ backgroundImage: `url(${CustomerServiceSuperstar2026})` }}
             >
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
               <div className="absolute bottom-4 left-4 text-white">

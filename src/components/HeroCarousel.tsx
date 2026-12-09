@@ -64,10 +64,9 @@ const membershipSlides: MembershipSlide[] = [
     description: 'Enhanced visibility and premium benefits',
     bulletPoints: [
       'All Basic Benefits',
-      'Website Link in Directory',
       'Free Monthly Luncheon Ticket',
       'Annual Feature in Richfield Reaper',
-      'Business Bio & Address Map'
+      'Professional Promotional Video'
     ],
     ctaText: 'Join Enhanced',
     ctaLink: membershipUrls.enhanced
@@ -81,8 +80,7 @@ const membershipSlides: MembershipSlide[] = [
       'All Enhanced Benefits',
       'Annual Radio Spotlight',
       'Free Luncheon Sponsorship',
-      'Placemat Advertising',
-      'Cover Image & Social Links'
+      'Placemat Advertising'
     ],
     ctaText: 'Join Elite',
     ctaLink: membershipUrls.elite
@@ -102,6 +100,13 @@ export const HeroCarousel = () => {
     const handled = await openExternalUrl(path);
     if (!handled) {
       navigate(path);
+    }
+  };
+
+  const handleExternalClick = async (url: string) => {
+    const handled = await openExternalUrl(url);
+    if (!handled) {
+      window.open(url, '_blank', 'noopener,noreferrer');
     }
   };
 
@@ -187,8 +192,15 @@ export const HeroCarousel = () => {
     const eventDate = new Date(event.startTime);
 
     return (
-      <div className="lg:text-start space-y-6 mb-4 px-4 md:px-32">
-        <div className="md:w-10/12 mx-auto lg:mx-0">
+      <div className="relative lg:text-start space-y-6 mb-4 px-4 md:px-32">
+        {event.coverImageUrl && (
+          <img
+            src={event.coverImageUrl}
+            alt={event.title}
+            className="hidden lg:block absolute right-32 top-0 h-60 w-72 rounded-lg object-cover shadow-xl border-2 border-white/30"
+          />
+        )}
+        <div className="md:w-10/12 lg:w-7/12 xl:w-8/12 mx-auto lg:mx-0">
           <p className="text-sm text-highlight font-semibold mb-2">UPCOMING EVENT</p>
           
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
@@ -230,6 +242,15 @@ export const HeroCarousel = () => {
             >
               View Event Details
             </Button>
+            {event.pageUrl && (
+              <Button
+                variant="outline"
+                className="w-full md:w-auto bg-transparent text-white border-white/70 hover:bg-white/10 hover:text-white font-semibold mt-3 md:mt-0"
+                onClick={() => handleExternalClick(event.pageUrl!)}
+              >
+                Click here for more info
+              </Button>
+            )}
           </div>
         </div>
       </div>

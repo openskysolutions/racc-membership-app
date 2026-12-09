@@ -10,7 +10,8 @@ import { Alert, AlertDescription } from '@/components/ui/alert';
 import { useAuthStore } from '@/stores/authStore';
 import { useEventDraftStore } from '@/stores/eventDraftStore';
 import { createCalendarEvent, updateCalendarEvent, getEventCustomFields, deleteCalendarEvent, getEventFlags, updateEventFlags, CalendarEvent, CreateEventPayload, UpdateEventPayload } from '@/services/calendar';
-import { uploadAvatar, validateAvatarFile, createImagePreview, revokeImagePreview, uploadEventCoverImage } from '@/services/avatarUpload';
+import { isValidImageType } from '@/lib/imageCompression';
+import { uploadAvatar, createImagePreview, revokeImagePreview, uploadEventCoverImage } from '@/services/avatarUpload';
 import { getFeaturedEventId, setFeaturedEventId } from '@/services/settingsService';
 
 /**
@@ -454,9 +455,10 @@ const EventFormDialog: React.FC<EventFormDialogProps> = ({
 
     try {
       // Validate file
-      const validation = validateAvatarFile(file);
-      if (!validation.valid) {
-        setError(validation.error || 'Invalid file');
+      // Only check the type here: uploadEventCoverImage compresses large photos
+      // itself, so a size check before compression rejects most real photos.
+      if (!isValidImageType(file)) {
+        setError('Please select a valid image file (JPEG, PNG, WebP)');
         return;
       }
 

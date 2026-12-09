@@ -36,9 +36,9 @@ const NominationForm: React.FC<NominationFormProps> = ({
   const [reason, setReason] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  // Calculate current and last year dynamically
-  const currentYear = new Date().getFullYear();
-  // const lastYear = currentYear - 1;
+  // Awards are presented in December, so from December on nominations are for next year
+  const now = new Date();
+  const currentYear = now.getMonth() === 11 ? now.getFullYear() + 1 : now.getFullYear();
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
