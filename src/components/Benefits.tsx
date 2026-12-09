@@ -97,7 +97,7 @@ const newMemberBenefits: string[] = [
   "Business announced as new member in Chamber newsletter, in newspaper, radio, and on social media",
 ];
 
-const optionalAddons: String[] = [
+const optionalAddons: string[] = [
   "Luncheon Sponsor: $100",
   "Pre-pay Monthly Luncheons: $170",
   "Ad on luncheon placemats: $300",
