@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 import { getFeaturedEventId } from '@/services/settingsService';
 import EventCoverImage from '@/assets/explosive-event-cover.jpg';
-import { getEventById, getUpcomingEvents } from '@/services/calendar';
+import { getEventById, getEventCustomFields, getUpcomingEvents } from '@/services/calendar';
 import type { CalendarEvent } from '@/services/calendar';
 
 const GHL_CALENDAR_ID = '9XpDcFHv3SmCUuHeuOOg';
@@ -15,7 +15,11 @@ export const HomepageCards: React.FC = () => {
   useEffect(() => {
     getFeaturedEventId()
       .then(async id => {
-        if (id) return getEventById(id);
+        if (id) {
+          // The single-event endpoint omits custom fields, so fetch the cover image separately
+          const [event, fields] = await Promise.all([getEventById(id), getEventCustomFields(id)]);
+          return { ...event, coverImageUrl: fields.coverImageUrl };
+        }
         // Fall back to the next upcoming event
         const upcoming = await getUpcomingEvents(GHL_CALENDAR_ID);
         return upcoming[0] ?? null;
