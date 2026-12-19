@@ -49,7 +49,6 @@ jobs:
       - name: Build frontend
         env:
           VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL }}
-          TEMP_GHL_TOKEN: ${{ secrets.TEMP_GHL_TOKEN }}
         run: npm run build
 
       - name: Test frontend build output
@@ -126,7 +125,6 @@ jobs:
           FCM_PRIVATE_KEY: ${{ secrets.FCM_PRIVATE_KEY }}
           # Frontend environment variables
           VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL }}
-          TEMP_GHL_TOKEN: ${{ secrets.TEMP_GHL_TOKEN }}
         run: |
           ssh -o StrictHostKeyChecking=no root@${{ vars.DEPLOY_HOST }} << ENDSSH
           # Add swap space if not already present (helps prevent OOM during builds)
@@ -166,7 +164,6 @@ jobs:
           export FCM_CLIENT_EMAIL="$FCM_CLIENT_EMAIL"
           export FCM_PRIVATE_KEY="$FCM_PRIVATE_KEY"
           export VITE_API_BASE_URL="$VITE_API_BASE_URL"
-          export TEMP_GHL_TOKEN="$TEMP_GHL_TOKEN"
           
           # Create backend .env file
           cd ghl-api
